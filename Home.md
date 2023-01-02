@@ -125,5 +125,37 @@ The result is printed to the console using the printf function, which takes a fo
 
 The return 0 statement at the end of the main function indicates that the program ran successfully and can be used to indicate the status of the program to the operating system or to other programs that may be calling it.
 
+Data_typechar.c
+Code:
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : a simple char datatype example
+*
+*
+*****************************************************************/
+#include<stdio.h>
+#include<conio.h>
+
+int main(void)
+
+{
+   //dchar w[10];
+   char w = 'T' ; //
+
+  printf("Character value for w is: %c\n", w); // percentile format for character is %c
+
+  return 0;
+
+
+}
+```
+This code defines a simple C program that declares a character variable w and assigns it the value 'T'. It then prints the value of w to the console using the printf function.
+
+The char data type is used to declare the variable w. This indicates that w is a character, which is a single letter, number, or symbol. Characters are represented in C using single quotes, as in 'T'.
+
+The value of w is printed to the console using the printf function, which takes a format string as its first argument. The format string in this case is "Character value for w is: %c\n", which specifies that the value of w should be printed as a character followed by a newline character. The %c in the format string is a placeholder that is replaced by the value of the w variable when the printf function is called.
+
+The return 0 statement at the end of the main function indicates that the program ran successfully and can be used to indicate the status of the program to the operating system or to other programs that may be calling it.
 
 
