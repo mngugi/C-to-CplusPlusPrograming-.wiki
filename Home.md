@@ -233,8 +233,8 @@ The result is printed to the console using the printf function, which takes a fo
 
 The return 0 statement at the end of the main function indicates that the program ran successfully and can be used to indicate the status of the program to the operating system or to other programs that may be calling it.
 
-ErrorHandling.c
-Code:
+### ErrorHandling.c
+**Code:**
 ```C
 /****************************************************************
 * Author : Mwangi Ngugi
