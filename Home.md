@@ -188,7 +188,7 @@ void main()
 
 
 }
-
+```
 This code defines a simple C program that declares a floating-point variable f and assigns it the value 0.25. It then prints the value of f to the console using the printf function.
 
 The float data type is used to declare the variable f. This indicates that f is a floating-point number, which is a number with a decimal point. Floating-point numbers are used to represent values that may be very large or very small, or that may have a large degree of precision.
@@ -197,7 +197,6 @@ The value of f is printed to the console using the printf function, which takes 
 
 The return 0 statement at the end of the main function indicates that the program ran successfully and can be used to indicate the status of the program to the operating system or to other programs that may be calling it.
 
-```
 ---
 
 ### Data_types.c
@@ -222,6 +221,7 @@ void main()
 
 
 }
+
 ```
 This code defines a simple C program that declares three integer variables a, b, and c, and then calculates the sum of a and b and stores the result in c.
 
@@ -232,3 +232,54 @@ The values 145 and 255 are assigned to the variables a and b, respectively, usin
 The result is printed to the console using the printf function, which takes a format string as its first argument. The format string in this case is " Sum of two integers a and b is: %d\n", which specifies that the result should be printed as a decimal integer followed by a newline character. The %d in the format string is a placeholder that is replaced by the value of the c variable when the printf function is called.
 
 The return 0 statement at the end of the main function indicates that the program ran successfully and can be used to indicate the status of the program to the operating system or to other programs that may be calling it.
+
+ErrorHandling.c
+Code:
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose :
+*errno value       Error
+* 1             Operation not permitted
+* 2             No such file or directory
+* 3             No such process
+* 4             Interrupted system call
+* 5             I/O error
+* 6             No such device or address
+* 7             Argument list too long
+* 8             Exec format error
+* 9             Bad file number
+* 10            No child processes
+* 11            Try again
+* 12            Out of memory
+* 13            Permission denied
+* obtained from https://www.geeksforgeeks.org/error-handling-c-programs/
+*****************************************************************/
+#include <stdio.h>
+#include <errno.h>
+
+int main()
+{
+
+    FILE *fp;
+
+    fp = fopen("ProgramsTAMMY.pdf", "r");
+    printf("The error number is %d\n", errno);
+    printf("The error message is : %s\n",
+                         strerror(errno));
+    perror("Message from perror");
+
+    return 0;
+
+}
+```
+This code defines a simple C program that attempts to open a file called "ProgramsTAMMY.pdf" for reading. If the file does not exist or if there is an error opening the file, the errno global variable is set to a non-zero value indicating the error.
+
+The errno.h header file is included in the program to define the errno global variable and the strerror function, which can be used to obtain a string representation of the error.
+
+The fopen function is used to open the file, and the return value is stored in the fp file pointer. If the file cannot be opened, fp is set to NULL.
+
+The value of errno is then printed to the console using the printf function, along with a string representation of the error obtained using the strerror function. The perror function is also called to print a message and the string representation of the error to the console.
+
+If the file "ProgramsTAMMY.pdf" does not exist or if there is an error opening the file, the program will print an error message to the console indicating the cause of the error. The specific error message and error code will depend on the reason the file could not be opened.
+
