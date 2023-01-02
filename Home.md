@@ -1,4 +1,39 @@
 ## Welcome to the C-programing-Recap wiki!
+### HelloWorldFunc.c
+**Code:**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : a simple hello world using a function
+*
+*Function to me is the beging of coding , however learning basics
+* is important
+*****************************************************************/
+#include<stdio.h>
+void start()
+{
+	printf("Hello World C Coders");
+}
+int main()
+{
+   // calls the start function
+   start();
+   return 0;
+}
+```
+This code defines a simple C program that prints "Hello World C Coders" to the console. The program consists of two functions: start and main.
+
+The start function is defined with the void return type, which means it does not return a value when it is called. It simply prints the string "Hello World C Coders" to the console using the printf function.
+
+The main function is the entry point of the program. It is defined with the int return type, which means it returns an integer value when it is called. In this case, the main function calls the start function and then returns 0 to indicate that the program ran successfully.
+
+To compile and run this program, you would need to save the code to a file with a .c extension, such as "hello.c", and then use a C compiler to compile the code. For example, you could use the gcc compiler on the command line as follows:
+
+**Code**
+`gcc hello.c -o hello`
+This would create an executable file called "hello" that you could run to execute the program. When you run the program, it will print "Hello World C Coders" to the console.
+---
+
 ### Arithmetic.h
 **Code:**
 ```C
