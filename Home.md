@@ -90,6 +90,8 @@ int main() {
 ```
 This would print the results of the arithmetic operations to the console.
 
+---
+
 ### Data_typeInt.c
 **Code:**
 ```C
@@ -125,8 +127,10 @@ The result is printed to the console using the printf function, which takes a fo
 
 The return 0 statement at the end of the main function indicates that the program ran successfully and can be used to indicate the status of the program to the operating system or to other programs that may be calling it.
 
-Data_typechar.c
-Code:
+---
+
+### Data_typechar.c
+**Code:**
 ```C
 /****************************************************************
 * Author : Mwangi Ngugi
@@ -158,4 +162,42 @@ The value of w is printed to the console using the printf function, which takes 
 
 The return 0 statement at the end of the main function indicates that the program ran successfully and can be used to indicate the status of the program to the operating system or to other programs that may be calling it.
 
+---
 
+### Data_typefloat.c
+**Code:**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : a simple program to show data type integer i.e, int
+*
+*
+*****************************************************************/
+
+#include<stdio.h>
+#include<conio.h>
+
+void main()
+
+{
+ float f = 0.25 ; //
+
+  printf("Float value for f is: %f\n", f); // percentile format for float is %f
+
+  return 0;
+
+
+}
+
+This code defines a simple C program that declares a floating-point variable f and assigns it the value 0.25. It then prints the value of f to the console using the printf function.
+
+The float data type is used to declare the variable f. This indicates that f is a floating-point number, which is a number with a decimal point. Floating-point numbers are used to represent values that may be very large or very small, or that may have a large degree of precision.
+
+The value of f is printed to the console using the printf function, which takes a format string as its first argument. The format string in this case is "Float value for f is: %f\n", which specifies that the value of f should be printed as a floating-point number followed by a newline character. The %f in the format string is a placeholder that is replaced by the value of the f variable when the printf function is called.
+
+The return 0 statement at the end of the main function indicates that the program ran successfully and can be used to indicate the status of the program to the operating system or to other programs that may be calling it.
+
+---
+
+
+```
