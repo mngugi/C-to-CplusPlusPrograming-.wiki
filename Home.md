@@ -197,7 +197,38 @@ The value of f is printed to the console using the printf function, which takes 
 
 The return 0 statement at the end of the main function indicates that the program ran successfully and can be used to indicate the status of the program to the operating system or to other programs that may be calling it.
 
+```
 ---
 
+### Data_types.c
+**Code:**
 
+```C
+// a simple program to show data type integer i.e, int
+#include<stdio.h>
+#include<conio.h>
+
+void main()
+
+{
+  int a, b, c;  // declare a int variables a,b and c ; then assign values 145 and 255
+  a = 145 ;
+  b = 255 ;
+  c = a + b ;
+
+  printf(" Sum of two integers a and b is: %d\n", c);
+
+  return 0;
+
+
+}
 ```
+This code defines a simple C program that declares three integer variables a, b, and c, and then calculates the sum of a and b and stores the result in c.
+
+The int data type is used to declare the variables a, b, and c. This indicates that these variables are integers, which are whole numbers with no decimal point.
+
+The values 145 and 255 are assigned to the variables a and b, respectively, using the assignment operator =. The sum of a and b is then calculated and stored in the variable c.
+
+The result is printed to the console using the printf function, which takes a format string as its first argument. The format string in this case is " Sum of two integers a and b is: %d\n", which specifies that the result should be printed as a decimal integer followed by a newline character. The %d in the format string is a placeholder that is replaced by the value of the c variable when the printf function is called.
+
+The return 0 statement at the end of the main function indicates that the program ran successfully and can be used to indicate the status of the program to the operating system or to other programs that may be calling it.
