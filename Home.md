@@ -32,6 +32,7 @@ To compile and run this program, you would need to save the code to a file with 
 **Code**
 `gcc hello.c -o hello`
 This would create an executable file called "hello" that you could run to execute the program. When you run the program, it will print "Hello World C Coders" to the console.
+
 ---
 
 ### Arithmetic.h
