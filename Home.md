@@ -381,8 +381,8 @@ It's important to note that the fscanf and fgets functions are being used to rea
 
 ---
 
-Global_variables.c
-Code:
+### Global_variables.c
+**Code:**
 
 ```C
 /****************************************************************
@@ -439,4 +439,42 @@ the number of oranges = 80
 the total number of fruits = 200
 
 ```
+array1.c
+Code:
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : A simple c program for array elements
+*
+*****************************************************************/
 
+#include<stdio.h>
+int main()
+{
+int i;
+char  apple, banana, oranges;
+// create an array of 10 elements
+
+int fruit[10]={10,20,30,40,50,60,70,80,90,100};
+
+for (i=0; i<10; i++)
+{
+ printf("Integer numbers in the array [%d] are: %d\n" , i,fruit[i] );
+}
+}
+```
+This C program defines an array of 10 integers called fruit and initializes it with the values 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. It then uses a for loop to iterate through the elements of the array and prints each element to the console. The output of the program would be:
+
+**Code**
+```C
+Integer numbers in the array [0] are: 10
+Integer numbers in the array [1] are: 20
+Integer numbers in the array [2] are: 30
+Integer numbers in the array [3] are: 40
+Integer numbers in the array [4] are: 50
+Integer numbers in the array [5] are: 60
+Integer numbers in the array [6] are: 70
+Integer numbers in the array [7] are: 80
+Integer numbers in the array [8] are: 90
+Integer numbers in the array [9] are: 100
+```
