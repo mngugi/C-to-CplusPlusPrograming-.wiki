@@ -326,4 +326,117 @@ The fprintf function is then used to write the string "...\n" to the file, and t
 
 Finally, the file is closed using the fclose function.
 
+---
+
+### Fileread.c
+**Code:**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : getchar() and putchar()
+** r - Opens an existing text file for reading purpose.
+* w -  Opens a text file for writing. If it does not exist, then a new file is
+*      created. Here your program will start writing content from the
+*      beginning of the file.
+* a -  Opens a text file for writing in appending mode. If it does not exist,
+*      then a new file is created. Here your program will start appending
+*      content in the existing file content.
+* r+ - Opens a text file for both reading and writing.
+* w+ - Opens a text file for both reading and writing. It first truncates the file
+*     to zero length if it exists, otherwise creates a file if it does not exist.
+* obtained from tutorials point notes
+*****************************************************************/
+#include <stdio.h>
+
+int main()
+{
+
+    FILE *fp;
+    char buff[25000];
+    fp = fopen("C Programs\C ProgramsTAMMY", "w+");
+    fscanf(fp, "%s", buff);
+    printf("1: %s\n", buff);
+
+    fgets(buff, 2500, (FILE*)fp);
+    printf("2: %s\n", buff);
+
+    fgets(buff, 2500, (FILE*)fp);
+    printf("3: %s\n", buff);
+
+
+    fclose(fp);
+
+}
+```
+
+This code is opening a file called "C Programs\C ProgramsTAMMY" in "w+" mode, which means it will be opened for writing and reading, and if the file doesn't exist it will be created.
+
+The fscanf function is then being used to read a string from the file and store it in the buff buffer. The %s format specifier tells fscanf to read a string from the file and store it in buff.
+
+The fgets function is then being used to read a line from the file and store it in the buff buffer. The first argument is the buffer to store the line in, the second argument is the maximum number of characters to read, and the third argument is the file to read from.
+
+Finally, the file is being closed using the fclose function.
+
+It's important to note that the fscanf and fgets functions are being used to read from the file, but it's not clear what data the file contains or where the file is located on the system, so it's not certain what the printf statements will output.
+
+---
+
+Global_variables.c
+Code:
+
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : A simple program for Declaring Global variable
+*
+*local variables are declared outside a function block;
+* and can only be used by statements that are inside that function
+*
+*****************************************************************/
+
+# include <stdio.h>
+int fruits;  /** global variable declaration outside the function **/
+int main ()
+
+{
+
+/** local variable declaration **/
+int bananas, oranges;
+
+
+/** initialization  **/
+
+bananas = 120;
+oranges = 80;
+
+fruits = (bananas + oranges);
+
+
+printf ("the number of bananas = %d\n", bananas);
+printf ("the number of oranges = %d\n", oranges);
+printf ("the total number of fruits = %d\n", fruits);
+
+return 0;
+
+
+}
+
+```
+This code is a simple program that demonstrates the use of global and local variables in C.
+
+At the top of the program, the global variable fruits is declared outside of any function. This means that it can be accessed by any code in the program, including inside the main function.
+
+Inside the main function, two local variables called bananas and oranges are declared. These variables can only be used within the main function and are not accessible from other parts of the program.
+
+The local variables are then initialized to the values 120 and 80, respectively. The global variable fruits is then set to the sum of bananas and oranges.
+
+Finally, the values of the three variables are printed to the console using the printf function. The output of the program will be:
+
+**Code**
+```C
+the number of bananas = 120
+the number of oranges = 80
+the total number of fruits = 200
+
+```
 
