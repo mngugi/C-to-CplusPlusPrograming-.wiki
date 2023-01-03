@@ -439,8 +439,8 @@ the number of oranges = 80
 the total number of fruits = 200
 
 ```
-array1.c
-Code:
+### array1.c
+**Code:**
 ```C
 /****************************************************************
 * Author : Mwangi Ngugi
