@@ -287,8 +287,8 @@ If the file "ProgramsTAMMY.pdf" does not exist or if there is an error opening t
 
 ---
 
-FileInandOut.c
-Code:
+### FileInandOut.c
+**Code:**
 ```C
 /****************************************************************
 * Author : Mwangi Ngugi
