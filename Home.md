@@ -285,3 +285,45 @@ The value of errno is then printed to the console using the printf function, alo
 
 If the file "ProgramsTAMMY.pdf" does not exist or if there is an error opening the file, the program will print an error message to the console indicating the cause of the error. The specific error message and error code will depend on the reason the file could not be opened.
 
+---
+
+FileInandOut.c
+Code:
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : getchar() and putchar()
+** r - Opens an existing text file for reading purpose.
+* w -  Opens a text file for writing. If it does not exist, then a new file is
+*      created. Here your program will start writing content from the
+*      beginning of the file.
+* a -  Opens a text file for writing in appending mode. If it does not exist,
+*      then a new file is created. Here your program will start appending
+*      content in the existing file content.
+* r+ - Opens a text file for both reading and writing.
+* w+ - Opens a text file for both reading and writing. It first truncates the file
+*     to zero length if it exists, otherwise creates a file if it does not exist.
+* obtained from tutorials point notes
+*****************************************************************/
+#include <stdio.h>
+
+int main()
+{
+
+    FILE *fp;
+    fp = fopen("C Programs\newtext.txt", "w+");
+    fprintf(fp, "...\n");
+    fputs("This is a created text document \n",fp);
+    fclose(fp);
+
+}
+```
+The purpose of this code is to create a new text file called "newtext.txt" in the "C Programs" folder, and write the string "This is a created text document" to it.
+
+The fopen function is used to open the file and create it if it doesn't exist, and the w+ mode specified in the second argument tells the function to open the file for writing and reading.
+
+The fprintf function is then used to write the string "...\n" to the file, and the fputs function is used to write the string "This is a created text document \n" to the file.
+
+Finally, the file is closed using the fclose function.
+
+
