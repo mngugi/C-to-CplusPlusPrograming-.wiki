@@ -1,4 +1,4 @@
-## Welcome to the C-programing-Recap wiki!
+## Welcome to the C-Programing-Recap wiki!
 ### HelloWorldFunc.c
 **Code:**
 ```C
@@ -88,7 +88,61 @@ int main() {
   return 0;
 }
 ```
-This would print the results of the arithmetic operations to the console.
+### sumaverage.c
+**Code:**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : a simple sum and average program
+*
+* add two numbers and perform the average examples of scanf()
+*****************************************************************/
+#include<stdio.h>
+
+int main(void)
+
+{
+  int first_number , second_number , sum;
+  float average;
+
+  // enter the values for first and second number
+
+  printf("Enter the first number:");
+   scanf("%d", &first_number);
+
+  printf("Enter the second number:");
+   scanf("%d", &second_number);
+
+  // add the sum
+
+  sum = first_number + second_number ;
+
+  // calculate the average
+
+  average = sum/2.0 ;
+
+  printf("Sum is %d and Average %f is :", sum , average);
+  getch();
+
+  return 0;
+
+
+
+}
+```
+This code reads two integers from the user and calculates their sum and average.
+
+The scanf function is used to read the values of first_number and second_number from the user. The & operator is used to pass the address of the variables, so that scanf can store the values read from the user in the appropriate memory locations.
+
+The sum of the two numbers is calculated by adding first_number and second_number and storing the result in the sum variable. The average is calculated by dividing the sum by 2.0 and storing the result in the average variable.
+
+Finally, the printf function is used to print the sum and average. The %d format specifier is used to print an integer, and the %f format specifier is used to print a float. The getch function is used to pause the program and wait for the user to press a key before exiting.
+
+The output of the program will be the sum and average of the two numbers entered by the user. For example, if the user enters 3 and 5, the output will be:
+
+`Sum is 8 and Average 4.000000 is :`
+
+---
 ### 2.headers1.c
 **Code:**
 ```C
@@ -1358,6 +1412,8 @@ int main()
 ```
 The strcpy function copies the string in the second argument (str1 in this case) to the first argument (str4). The strcat function concatenates (appends) the string in the second argument (str2) to the string in the first argument (str1) and stores the result in the first argument. The strcmp function compares the two strings and returns an integer indicating the result of the comparison: 0 if the strings are equal, a positive number if the first string is lexicographically greater than the second, and a negative number if the first string is lexicographically smaller than the second. The strlen function returns the length of the string, not including the null character.
 
+---
+
 ### structs1.c
 **Code:**
 ```C
@@ -1414,12 +1470,14 @@ int main()
 
     return 0;
 }
+
 ```
 This code defines a struct called Records that has four fields: Title, Student, Course, and id. The struct is used to store information about a student, such as their name, course, and student ID.
 
 Two variables of type struct Records, called student1 and student2, are declared and initialized with different values for each field. The strcpy function is used to copy strings to the Title, Student, and Course fields of each student.
 
 The printf function is then used to print the values of the fields for both students. The output will be:
+
 
 **Code**
 ```C
@@ -1435,3 +1493,53 @@ Student Course: Mechanical Engineering
 Student Id: 2040745
 ---------------------------------------
 ```
+### unions.c
+**Code:**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : unions  in c programming
+*
+*****************************************************************/
+#include <stdio.h>
+#include <string.h>
+
+
+union Type
+{
+    int a;
+    float b;
+    char str[20];
+};
+
+int main()
+{
+
+    union Type types;
+
+    types.a = 100;
+    types.b = 1400.045;
+    strcpy( types.str, "I love this game" );
+
+    printf("Integer a : %d\n",types.a);
+    printf("Float b : %f\n",types.b);
+    printf("Character string  : %s\n",types.str);
+
+    return 0;
+}
+```
+This code defines a union called Type that has three fields: a, b, and str. A union is a type of data structure in C that allows you to store different data types in the same memory location. In this case, the Type union can store an integer, a float, or a string.
+
+The Type union is used to store different values in its fields. The integer 100 is stored in the a field, the float 1400.045 is stored in the b field, and the string "I love this game" is stored in the str field.
+
+The printf function is then used to print the values of the fields of the Type union. The %d format specifier is used to print an integer, the %f format specifier is used to print a float, and the %s format specifier is used to print a string.
+
+The output of the program will be:
+
+**Code**
+```C
+Integer a : 100
+Float b : 1400.045000
+Character string  : I love this game
+```
+Note that the value of the b field may not be printed exactly as it was stored, due to the way floating-point numbers are represented in memory.
