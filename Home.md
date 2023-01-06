@@ -555,7 +555,7 @@ double Aveg(int arr[], int size) //function Aveg
 }
 ```
 ### arraypointer.c
-** Code: **
+**Code: **
 ```C
 /****************************************************************
 * Author : Mwangi Ngugi
@@ -588,5 +588,114 @@ int main()
     return 0;
 }
 ```
+This program is similar to the first program, but it introduces some new concepts. The program declares an array of 5 integers called arr_balance, initializes it with some values, and then declares a pointer called p to a double type. The pointer p is then assigned the address of the first element of the arr_balance array.
+
+The program then uses two for loops to print out the values of the elements in the arr_balance array. The first for loop uses the pointer p to access the elements of the array, while the second for loop uses the name of the array as a pointer to access the elements.
+
+The output of this program would be a list of 5 floating-point numbers, each on its own line. The first number would be the value of the first element of the arr_balance array, the second number would be the value of the second element, and so on until the last number, which would be the value of the fifth element.
+
+### formal_parameters.c
+**Code:**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : A simple program for Declaring formal parameters
+*Formal parameters are treated as local variables inside the main function
+*they take precedence over global variables
+*
+*****************************************************************/
+
+# include <stdio.h>
+int fruits;  /** global variable declaration outside the function **/
+int main ()
+
+{
+
+/** local variable declaration **/
+int bananas, oranges;
+int fruits = 0;
+
+/** initialization  **/
+
+bananas = 120;
+oranges = 80;
+
+fruits = sum(bananas,oranges);
+printf ("the total number of fruits = %d\n", fruits);
+
+
+
+return 0;
+
+}
+
+/** function sum declaration **/
+int sum(int bananas, int oranges)
+{
+printf ("the number of bananas = %d\n", bananas);
+printf ("the number of oranges = %d\n", oranges);
+
+return bananas + oranges ;
+}
+```
+This program declares a global variable called fruits and a main function that declares and initializes two local variables, bananas and oranges. The main function then calls a function called sum, which takes two arguments, bananas and oranges. These arguments are called formal parameters, and they are treated as local variables inside the sum function.
+
+The sum function prints out the values of the bananas and oranges variables, adds them together, and returns the result. The main function then prints out the result returned by the sum function.
+
+The output of this program would be the following three lines:
+
+**Code**
+```C
+the number of bananas = 120
+the number of oranges = 80
+the total number of fruits = 200
+```
+### function_max.c
+**Code**
+```C
+#include <stdio.h>
+
+// function declaration
+int max(int num1, int num2);
+
+int main()
+{
+ // local variable definition
+
+int a = 1000;
+int b = 200;
+
+int ret;
+
+// calling a function to get max value
+ret = max(a,b);
+
+printf("Max value is: %d\n", ret);
+
+return 0;
+
+}
+
+
+// function returning the max between 2 numbers
+
+int max(int num1, int num2)
+{
+  // local variable declaration
+  int result;
+  if (num1 > num2)
+   result = num1;
+  else
+   result = num2;
+
+  return result;
+
+}
+```
+This program defines a function called max that takes two integers as arguments and returns the larger of the two. The main function declares two local variables, a and b, and initializes them with some values. It then calls the max function and passes a and b as arguments.
+
+The max function compares num1 and num2 and assigns the larger value to the local variable result. It then returns result to the calling function.
+
+In this case, the main function prints out the value returned by the max function. The output of the program would be a single line with the larger of the two values: "Max value is: 1000".
 
 
