@@ -1247,3 +1247,191 @@ The scanf function is used to read a string from the user and store it in the na
 The getch function is used to pause the program and wait for the user to press a key before exiting. This is useful when running the program in a console window, as it allows the user to see the output before the window closes.
 
 ---
+### strings.c
+**Code**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : a simple c string program
+*
+*
+*****************************************************************/
+#include<stdio.h>
+#include<conio.h>
+
+int main()
+{
+    char citizens[8] = {'n','e','t','i','z','e','n','s','\0'};
+
+    printf("New type of Citizens: %s\n",citizens);
+
+    return 0;
+}
+```
+This code defines an array of characters called citizens and initializes it with the characters 'n', 'e', 't', 'i', 'z', 'e', 'n', 's', and '\0'. The '\0' character is the null character and it is used to mark the end of a string in C.
+
+The printf function is then used to print the string represented by the citizens array. The %s format specifier is used to print a string, and the \n escape sequence is used to add a new line after the string.
+
+The output of the program will be:
+
+**Code**
+`New type of Citizens: netizens`
+
+---
+### strings1.c
+**Code**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : a string functions program
+* strcpy, strcat, strlen, strcmp, strchr, strstr
+*
+*****************************************************************/
+#include <stdio.h>
+#include <string.h>
+
+int main()
+{
+    char str1[20] = "Programming";
+    char str2[20] = "good";
+    char str3[20] = "Cybersec";
+    char str4[100];
+    char str5[100];
+
+ int len;
+
+    // copy str1 into str4
+
+    strcpy(str1, str2);
+    printf("String copy (strcpy) :  %s\n ", str4);
+
+    strcat(str1, str2);
+    printf("String copy (strcpy) :  %s\n ", str4);
+
+    strcmp(str1, str3);
+    printf("String copy (strcpy) : %s\n ", str4);
+
+    len = strlen(str2);
+    printf("string length :  %d\n", len);
+    return 0;
+
+
+}
+```
+This code uses several string manipulation functions from the string.h library: strcpy, strcat, strlen, strcmp, strchr, and strstr.
+
+However, there are some mistakes in the way these functions are being used.
+### Version 2 of the code:
+
+**Code**
+#include <stdio.h>
+#include <string.h>
+
+int main()
+{
+    char str1[20] = "Programming";
+    char str2[20] = "good";
+    char str3[20] = "Cybersec";
+    char str4[20];
+    char str5[20];
+
+    int len;
+
+    // copy str1 into str4
+    strcpy(str4, str1);
+    printf("String copy (strcpy) :  %s\n ", str4);
+
+    // concatenate str1 and str2 and store the result in str5
+    strcat(str1, str2);
+    printf("String concatenation (strcat) :  %s\n ", str1);
+
+    // compare str1 and str3 and print the result
+    int result = strcmp(str1, str3);
+    printf("String comparison (strcmp) : %d\n", result);
+
+    // find the length of str2
+    len = strlen(str2);
+    printf("string length (strlen) :  %d\n", len);
+
+    return 0;
+}
+```
+The strcpy function copies the string in the second argument (str1 in this case) to the first argument (str4). The strcat function concatenates (appends) the string in the second argument (str2) to the string in the first argument (str1) and stores the result in the first argument. The strcmp function compares the two strings and returns an integer indicating the result of the comparison: 0 if the strings are equal, a positive number if the first string is lexicographically greater than the second, and a negative number if the first string is lexicographically smaller than the second. The strlen function returns the length of the string, not including the null character.
+
+### structs1.c
+**Code:**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : introducing structure.
+* Structure:  a struct statement that defines a new data type,
+* with more than one number .
+*
+*****************************************************************/
+struct Records
+{
+    char Title[50];
+    char Student[50];
+    char Course[100];
+    int id;
+};
+
+int main()
+{
+    struct Records student1;
+    struct Records student2;
+
+    // student1 details
+    strcpy(student1.Title,"Doctor" );
+    strcpy(student1.Student,"Shaolin Osaka");
+    strcpy(student1.Course,"Medicine Anatomy");
+    student1.id = 2040672;
+
+    // student2 details
+    strcpy(student2.Title,"Engineer" );
+    strcpy(student2.Student,"Okanawi Kagawa");
+    strcpy(student2.Course,"Mechanical Engineering");
+    student2.id = 2040745;
+
+    printf("--------------------------------------- \n");
+
+    // output student1
+    printf("Student Title: %s\n",student1.Title);
+    printf("Student Student: %s\n",student1.Student);
+    printf("Student Course: %s\n",student1.Course);
+    printf("Student Id: %d\n",student1.id);
+
+    printf("---------------------------------------\n");
+
+    // output student2
+
+    printf("Student Title: %s\n",student2.Title);
+    printf("Student Student: %s\n",student2.Student);
+    printf("Student Course: %s\n",student2.Course);
+    printf("Student Id: %d\n",student2.id);
+
+    printf("---------------------------------------\n");
+
+    return 0;
+}
+```
+This code defines a struct called Records that has four fields: Title, Student, Course, and id. The struct is used to store information about a student, such as their name, course, and student ID.
+
+Two variables of type struct Records, called student1 and student2, are declared and initialized with different values for each field. The strcpy function is used to copy strings to the Title, Student, and Course fields of each student.
+
+The printf function is then used to print the values of the fields for both students. The output will be:
+
+**Code**
+```C
+---------------------------------------
+Student Title: Doctor
+Student Student: Shaolin Osaka
+Student Course: Medicine Anatomy
+Student Id: 2040672
+---------------------------------------
+Student Title: Engineer
+Student Student: Okanawi Kagawa
+Student Course: Mechanical Engineering
+Student Id: 2040745
+---------------------------------------
+```
