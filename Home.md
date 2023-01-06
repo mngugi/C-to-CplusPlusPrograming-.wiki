@@ -6,7 +6,7 @@
 * Author : Mwangi Ngugi
 * Purpose : a simple hello world using a function
 *
-*Function to me is the beging of coding , however learning basics
+*Function to me is the beginning of coding , however learning basics
 * is important
 *****************************************************************/
 #include<stdio.h>
@@ -89,6 +89,31 @@ int main() {
 }
 ```
 This would print the results of the arithmetic operations to the console.
+### 2.headers1.c
+**Code:**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : This program uses a Arithmetic.h
+*  created by the author
+*****************************************************************/
+#include <stdio.h>
+#include "Arithmetic.h"
+
+int main()
+{
+
+    printf("---- Start My Headers ---- \n\n");
+    Subtract(4500, 1700);
+    Add(120, 5);
+    Division(133000056, 260 );
+    Multiplication(6987, 5);
+    Modulus(6800, 25);
+    printf("---- End My Headers ---- \n");
+    return 0;
+
+}
+```
 
 ---
 
@@ -795,8 +820,135 @@ Entered: Hello, world!
 It's important to note that the gets function is considered to be dangerous to use because it does not check the size of the input, which can lead to a buffer overflow vulnerability. It is recommended to use fgets instead.
 
 ---
+### intcharfloat.c
+**Code**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : Combining int char float
+*
+*
+*****************************************************************/
+#include<stdio.h>  // standard in put out put header function , which contains string package
+#include<conio.h>  // console character input function
 
 
+void main()
+
+{
+   int h = 1000;
+   float n = 995.5;
+   char s = 'sure' ;
+
+
+    printf("Hi kamaa can i get change for, %d\n", h);
+    printf("oops!! you have made a minor error this change is %f\n", n);
+    printf("let check, %c\n", s);
+
+
+    return 0;
+}
+```
+This program is a simple program that demonstrates how to combine and print out variables of different types using the printf function.
+
+The program declares an integer h, a floating-point number n, and a character s. It then uses the printf function to print out each of these variables, along with some text.
+
+The printf function is a standard C function for printing output to the console. It takes a format string as its first argument, followed by a list of variables to be printed. The format string specifies how the variables should be formatted and includes placeholders for each variable.
+
+In this case, the first printf statement prints out an integer using the %d placeholder, the second printf statement prints out a floating-point number using the %f placeholder, and the third printf statement prints out a character using the %c placeholder.
+
+The output of this program would be three lines of text, with the values of the h, n, and s variables printed in the appropriate placeholders:
+
+**Code**
+Hi kamaa can i get change for, 1000
+oops!! you have made a minor error this change is 995.500000
+let check, s
+
+---
+
+### local_variables.c
+**Code**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : A simple program for Declaring local variable
+*
+*local variables are declared inside a function block;
+* and can only be used by statements that are inside that function
+*
+*****************************************************************/
+
+# include <stdio.h>
+
+int main ()
+{
+
+/** local variable declaration **/
+int bananas, oranges;
+int fruits;
+
+/** initialization  **/
+
+bananas = 120;
+oranges = 80;
+
+fruits = (bananas + oranges);
+
+
+printf ("the number of bananas = %d\n", bananas);
+printf ("the number of oranges = %d\n", oranges);
+printf ("the total number of fruits = %d\n", fruits);
+
+return 0;
+
+
+}
+```
+This program is a simple program that demonstrates how to declare and use local variables in C.
+
+The program declares three local variables: bananas, oranges, and fruits. It initializes bananas and oranges with some values and then adds them together to calculate the total number of fruits.
+
+Local variables are variables that are declared inside a function block and can only be used by statements that are inside that function. In this case, the bananas, oranges, and fruits variables are all local variables because they are declared inside the main function.
+
+The program then uses the printf function to print out the values of the bananas, oranges, and fruits variables.
+
+The output of this program would be three lines of text, with the values of the bananas, oranges, and fruits variables printed in the appropriate placeholders:
+
+**Code**
+```C
+the number of bananas = 120
+the number of oranges = 80
+the total number of fruits = 200
+
+```
+---
+### parametarized.c
+**Code**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : Preprocessors operators
+* the macro is normally confined to a single line
+*****************************************************************/
+#include <stdio.h>
+
+#define MAX(i,j)((i) > (j)) ? (i) : (j))
+
+int main(void)
+{
+    printf("the maximum number is %d\n", MAX(50, 80));
+    return 0;
+}
+```
+This program demonstrates the use of a preprocessor macro in C. A macro is a piece of code that is replaced by the preprocessor with a predefined value or block of code.
+
+The program defines a macro called MAX that returns the larger of two values. The macro is defined using the #define preprocessor directive and is followed by the name of the macro and the code to be expanded. The code to be expanded can include placeholders for arguments, which are represented by (i) and (j) in this case.
+
+The MAX macro is then used in the printf function to print out the larger of the two values, 50 and 80.
+
+The output of this program would be a single line of text with the larger of the two values: "the maximum number is 80".
+
+---
 
 
 
