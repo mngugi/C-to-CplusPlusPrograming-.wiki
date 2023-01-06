@@ -1029,10 +1029,106 @@ Address of a variable: xxxxxx
 Address of a variable: xxxxxx
 ```
 ---
+### pointers2.c
+**Code**
 
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : Introduction to Pointers in C programming
+* A pointer is a direct access to a memory location
+*
+*****************************************************************/
+#include<stdio.h>
+#include<conio.h>
+int main()
+{
+int var = 400; // variable declaration
+int *ip;      // pointer declaration
+ip = &var;    // stores address of var in pointer variable
+int *ptr = NULL;
 
+printf("Memory address of var variable: %x\n", &var);
+printf("Address stored in ip variable: %x\n", ip);
+printf("Value of *ip variable: %d\n", *ip);
+printf("The NULL value of *ptr is: %d\n ", ptr );
 
+return 0;
 
+}
+```
+This program is a simple program that demonstrates the basic concepts of pointers in C.
+
+The program declares an integer variable var and a pointer variable ip. It then assigns the memory address of var to ip using the & operator. The ip variable now points to the memory location of var.
+
+The program also declares a second pointer variable ptr and assigns it the value NULL, which is a special value used to indicate that a pointer does not point to a valid memory location.
+
+The program then uses the printf function to print out the memory address of var, the value stored in ip, and the value of ptr.
+
+The output of this program would be four lines of text with the memory address of var, the value stored in ip, the value of *ip, and the value of ptr:
+
+**Code**
+```C
+Memory address of var variable: xxxxxx
+Address stored in ip variable: xxxxxx
+Value of *ip variable: 400
+The NULL value of *ptr is: 0
+```
+---
+
+### pointers3.c
+**Code**
+
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : a C program for pointer increment the variable pointer to
+* access each succeeding element of the array
+*
+*
+*****************************************************************/
+#include<stdio.h>
+const int MAX = 3;
+
+int main()
+{
+    int var[] = {100,250,380};
+    int i, *ptr;
+
+    // array address in pointer
+
+    ptr = var;
+    for (i=0; i<MAX; i++)
+    {
+        printf("Address of var[%d] = %x\n", i, ptr);
+        printf("Address of var[%d] = %x\n", i, *ptr);
+
+        ptr++;  // move to next memory location
+
+    }
+    return 0;
+}
+```
+This program is a simple program that demonstrates how to use pointers to access elements of an array in C.
+
+The program declares an integer array var with three elements and a pointer variable ptr. It then assigns the memory address of the first element of var to ptr.
+
+The program then enters a loop that iterates over the elements of var. For each iteration, it prints out the memory address of the element using the ptr variable, and the value of the element using the *ptr expression.
+
+The ptr variable is then incremented using the ptr++ statement, which moves it to the next memory location. This allows the loop to access each successive element of the array.
+
+The output of this program would be six lines of text with the memory addresses and values of the elements of the var array:
+
+**Code**
+```C
+Address of var[0] = xxxxxx
+Value of var[0] = 100
+Address of var[1] = xxxxxx
+Value of var[1] = 250
+Address of var[2] = xxxxxx
+Value of var[2] = 380
+```
+---
 
 
 
