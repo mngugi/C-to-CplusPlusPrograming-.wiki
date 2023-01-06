@@ -1130,5 +1130,120 @@ Value of var[2] = 380
 ```
 ---
 
+### pointers4.c
+**Code**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : a C program for pointer decrementing  the variable pointer to
+* access each succeeding element of the array
+*
+*
+*****************************************************************/
+#include<stdio.h>
+const int MAX = 3;
+
+int main()
+{
+    int var[] = {100,250,380};
+    int i, *ptr;
+
+    // array address in pointer
+
+    ptr = var;
+    for (i=MAX; i>0; i--)
+    {
+        printf("Address of var[%d] = %x\n", i, ptr);
+        printf("Address of var[%d] = %x\n", i, *ptr);
+
+        ptr--;  // move to next memory location
+
+    }
+    return 0;
+}
+
+```
+
+This code is using a pointer to access and print the addresses and values of the elements of the array var.
+
+The pointer ptr is initialized to the starting address of the array var. Then, the loop iterates from MAX to 0 and in each iteration, it prints the address of the current element and the value stored at that address. The pointer is decremented after each iteration, so it points to the next element in the array.
+
+The output of the program will be the addresses and values of the elements of the array var in reverse order, since the loop is iterating backwards.
+
+For example, if the starting address of the array var is 0x7fff5fbff9d0, the output will be:
+
+**Code**
+```C
+Address of var[3] = 0x7fff5fbff9d0
+Address of var[3] = 100
+Address of var[2] = 0x7fff5fbff9cc
+Address of var[2] = 250
+Address of var[1] = 0x7fff5fbff9c8
+Address of var[1] = 380
+
+---
+### pointers5.c
+**Code**
+
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : a C program for pointer decrementing  the variable pointer to
+* access each succeeding element of the array
+*
+*
+*****************************************************************/
+
+#include<stdio.h>
+#include<strings.h>
+const int MAX = 5;
+
+int main()
+{
+    char *names[] = { "Mamadu","Pote", "Balde", "Seidou", "Dialo"};
+
+    int i = 0;
+    for (i = 0; i<MAX; i++)
+    {
+        printf("Value of names[%d] = %s\n", i , *(names+i));
+    }
+
+    return 0;
+}
+
+```
+In C, arrays are accessed using the square brackets notation, so names[i] would be the correct syntax to access the element at index i of the array names.
+
+However, in this code, names is being treated as a pointer to the first element of the array, and pointers do not support the square brackets notation for accessing elements. Instead, you should use the dereference operator * to access the element pointed to by the pointer.
+
+---
+
+### readandoutput.c
+**Code**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : Read and output characters
+*
+*
+*****************************************************************/
+#include<stdio.h>  // standard in put out put header function , which contains string package
+#include<conio.h>  // console character input function
+
+int main()
+{
+    char name[30];
+    printf("Enter your name: ");
+    scanf("%s", name);
+    printf("Welcome to C, %s", name);
+    getch();
+}
+```
+This code reads a string from the user and prints it back to the screen.
+
+The scanf function is used to read a string from the user and store it in the name array. The & operator is not needed when passing the name array to scanf, because arrays are already pointers to their first element.
 
 
+The getch function is used to pause the program and wait for the user to press a key before exiting. This is useful when running the program in a console window, as it allows the user to see the output before the window closes.
+
+---
