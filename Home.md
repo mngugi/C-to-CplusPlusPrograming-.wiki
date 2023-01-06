@@ -1375,9 +1375,11 @@ int main()
 This code uses several string manipulation functions from the string.h library: strcpy, strcat, strlen, strcmp, strchr, and strstr.
 
 However, there are some mistakes in the way these functions are being used.
+
 ### Version 2 of the code:
 
 **Code**
+```C
 #include <stdio.h>
 #include <string.h>
 
