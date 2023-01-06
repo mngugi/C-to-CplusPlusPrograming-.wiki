@@ -949,6 +949,89 @@ The MAX macro is then used in the printf function to print out the larger of the
 The output of this program would be a single line of text with the larger of the two values: "the maximum number is 80".
 
 ---
+### preprocessors1.c
+**Code**
+
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : Preprocessors operators
+* the macro is normally confined to a single line
+*#define Substitutes a preprocessor macro.
+*#include Inserts a particular header from another file.
+*#undef Undefines a preprocessor macro.
+*#ifdef Returns true if this macro is defined.
+*#ifndef Returns true if this macro is not defined.
+*#if Tests if a compile time condition is true.
+*#else The alternative for #if.
+*#elif #else and #if in one statement.
+*#endif Ends preprocessor conditional.
+*#error Prints error message on stderr.
+*#pragma Issues special commands to the compiler, using a standardized
+*****************************************************************/
+#include <stdio.h>
+
+#define msg_for(i,j) \
+     printf(#i  " and " #j ": Third best please!\n" )
+
+int main(void)
+{
+    msg_for( Egypt, Kenya);
+
+    return 0;
+}
+```
+This program is similar to the previous program, but it demonstrates the use of the # operator to stringize a macro argument.
+
+The # operator is used to convert a macro argument into a string literal. In this case, the msg_for macro takes two arguments, i and j, and prints out a message using the printf function. The message includes the values of i and j, which are stringized using the # operator.
+
+The msg_for macro is then used in the main function to print out a message with the arguments "Egypt" and "Kenya".
+
+The output of this program would be a single line of text with the values of the i and j arguments: "Egypt and Kenya: Third best please!".
+
+---
+
+### pointers1.c
+**Code**
+
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : A simple c program introducing pointers
+* Pointers in c are used for dynamic memory allocation
+** ***************************************************************/
+#include <stdio.h>
+
+int main()
+{
+  int a;
+  char arr[20];
+
+  printf("Address of a variable: %x\n", &a);
+  printf("Address of a variable: %x\n", &arr);
+
+  return 0 ;
+
+}
+
+```
+This program is a simple program that demonstrates how to use pointers in C. Pointers are variables that hold the memory address of another variable.
+
+The program declares an integer variable a and a character array arr. It then uses the & operator to get the memory address of each variable and prints it out using the printf function.
+
+The & operator is used to get the memory address of a variable. In this case, the &a expression gets the memory address of the a variable, and the &arr expression gets the memory address of the arr array.
+
+The output of this program would be two lines of text with the memory addresses of the a and arr variables in hexadecimal format:
+
+**Code**
+```C
+Address of a variable: xxxxxx
+Address of a variable: xxxxxx
+```
+---
+
+
+
 
 
 
