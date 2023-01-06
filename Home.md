@@ -432,6 +432,7 @@ The local variables are then initialized to the values 120 and 80, respectively.
 
 Finally, the values of the three variables are printed to the console using the printf function. The output of the program will be:
 
+
 **Code**
 ```C
 the number of bananas = 120
@@ -439,6 +440,9 @@ the number of oranges = 80
 the total number of fruits = 200
 
 ```
+
+---
+
 ### array1.c
 **Code:**
 ```C
@@ -478,6 +482,10 @@ Integer numbers in the array [7] are: 80
 Integer numbers in the array [8] are: 90
 Integer numbers in the array [9] are: 100
 ```
+
+
+---
+
 ### array2.c
 **Code:**
 ```C
@@ -554,6 +562,10 @@ double Aveg(int arr[], int size) //function Aveg
     return avg;
 }
 ```
+
+
+---
+
 ### arraypointer.c
 **Code: **
 ```C
@@ -593,6 +605,8 @@ This program is similar to the first program, but it introduces some new concept
 The program then uses two for loops to print out the values of the elements in the arr_balance array. The first for loop uses the pointer p to access the elements of the array, while the second for loop uses the name of the array as a pointer to access the elements.
 
 The output of this program would be a list of 5 floating-point numbers, each on its own line. The first number would be the value of the first element of the arr_balance array, the second number would be the value of the second element, and so on until the last number, which would be the value of the fifth element.
+
+---
 
 ### formal_parameters.c
 **Code:**
@@ -650,6 +664,9 @@ the number of bananas = 120
 the number of oranges = 80
 the total number of fruits = 200
 ```
+
+---
+
 ### function_max.c
 **Code**
 ```C
@@ -697,5 +714,90 @@ This program defines a function called max that takes two integers as arguments 
 The max function compares num1 and num2 and assigns the larger value to the local variable result. It then returns result to the calling function.
 
 In this case, the main function prints out the value returned by the max function. The output of the program would be a single line with the larger of the two values: "Max value is: 1000".
+
+---
+### getandputchars.c
+**Code:**
+
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : getchar() and putchar()
+*
+*****************************************************************/
+#include <stdio.h>
+
+int main()
+{
+    int s;
+    printf("Enter a value: ");
+    s = getchar();             // gets the first character of the input
+
+    printf("\n Entered: ");
+    putchar(s);
+
+    return 0;
+
+}
+```
+
+This program uses the getchar and putchar functions to read a single character from the user and then print it back out.
+
+The getchar function reads a character from the standard input (usually the keyboard) and returns it as an integer. In this case, the character is stored in the variable s.
+
+The putchar function takes a single character as an argument and prints it to the standard output (usually the screen). In this case, the character stored in s is printed out.
+
+The output of this program would be a prompt asking the user to enter a value, followed by the character that the user entered and a newline. For example, if the user entered the letter 'a', the output would be:
+
+**Code**
+```C
+Enter a value: 
+Entered: a
+```
+---
+
+### getsandputs.c
+**Code:**
+
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : getchar() and putchar()
+*
+*****************************************************************/
+#include <stdio.h>
+
+int main()
+{
+    char sentence[100];
+    printf("Enter a value: ");
+    gets(sentence);            // gets the first character of the input
+
+    printf("\n Entered: ");
+    puts(sentence);
+
+
+    return 0;
+
+}
+```
+This program is similar to the previous program, but it uses the gets and puts functions instead of getchar and putchar.
+
+The gets function reads a line of text from the standard input (usually the keyboard) and stores it in a character array (in this case, sentence). The puts function takes a character array as an argument and prints it to the standard output (usually the screen).
+
+The output of this program would be a prompt asking the user to enter a value, followed by the line of text that the user entered. For example, if the user entered the string "Hello, world!", the output would be:
+
+**Code**
+```C
+Enter a value: 
+Entered: Hello, world!
+```
+It's important to note that the gets function is considered to be dangerous to use because it does not check the size of the input, which can lead to a buffer overflow vulnerability. It is recommended to use fgets instead.
+
+---
+
+
+
+
 
 
