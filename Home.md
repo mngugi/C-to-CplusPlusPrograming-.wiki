@@ -478,3 +478,115 @@ Integer numbers in the array [7] are: 80
 Integer numbers in the array [8] are: 90
 Integer numbers in the array [9] are: 100
 ```
+### array2.c
+**Code:**
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : a simple array program
+*
+*
+*****************************************************************/
+#include<stdio.h>
+
+int main ()
+{
+    int a[20];
+    int i, j;
+ // array output
+    for (i=0; i<20; i++)
+    {
+       a[i] = i + 20;
+    }
+    for(j=0; j<20; j++)
+    {
+        printf("Elements in [%d] = %d\n ", j , a[j]);
+    }
+
+    return 0;
+}
+```
+The program initializes an array of 20 integers called a. Then, it uses a for loop to fill each element of the array with its index plus 20. Next, the program prints out each element of the array using another for loop.
+
+The output of this program would be a list of integers from 20 to 39, with each integer on its own line. The first number would be 20, the second number would be 21, and so on until the last number, which would be 39.
+
+---
+
+### array3.c
+**Code:**
+
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : A simple c program for passing array parameter using a
+* function
+*
+*****************************************************************/
+#include<stdio.h>
+// this  program calla for the function Aveg
+double Aveg(int arr[], int size);
+int main ()
+{
+int arr_balance[5] = {1000,2000,3000,1700,5000};
+double avg;
+avg = Aveg(arr_balance, 5);  // pass a pointer to the array as sn argument
+
+// output
+
+printf("Average is: %f", avg);
+
+}
+// this program the following function, which takes an array as an argument along
+//with another argument and based on the passed arguments, it returns the
+//average of the numbers passed through the array
+// According to C programming tutorial
+double Aveg(int arr[], int size) //function Aveg
+{
+    int i;
+    double avg;
+    double sum;
+
+    for (i=0; i < size; ++i)
+    {
+        sum += arr[i];
+    }
+    avg = sum/size;
+    return avg;
+}
+```
+### arraypointer.c
+** Code: **
+```C
+/****************************************************************
+* Author : Mwangi Ngugi
+* Purpose : A simple c program for passing array parameter using a
+* function
+*
+*****************************************************************/
+#include<stdio.h>
+int main()
+{
+    int arr_balance[5] = {1000,2000,3000,1700,5000};
+    double *p;
+    int i ;
+
+    p = arr_balance;
+
+    // output each array elements
+
+    printf("Array values using pointer\n");
+    for (i=0; i<5; i++)
+    {
+     printf("*(p + %d) : %f\n", i, *(p+1));
+    }
+    printf("Array values using balance as address\n");
+
+    for (i=0; i<5; i++)
+    {
+     printf("*(arr_balance + %d) : %f\n", i, *(arr_balance+1));
+    }
+    return 0;
+}
+```
+
+
