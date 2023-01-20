@@ -1553,7 +1553,7 @@ Note that the value of the b field may not be printed exactly as it was stored, 
 ---
 
 ## C Graphical User Interface
-**Code: **
+**Code:**
 
 ```C
 /** This Coding Exercise shows how to make GUI applications using GTK Toolkit  **/
