@@ -1574,3 +1574,8 @@ return 0;
 
 ```
 
+This C code uses the GTK (GIMP Toolkit) library to create a GUI (graphical user interface) application. GTK is an open-source, cross-platform toolkit for creating graphical user interfaces. It is based on object-oriented programming principles and is event-driven, meaning that it responds to user interactions such as button clicks and key presses.
+
+In this code, the gtk_init() function is used to initialize the GTK library and parse command line options. A new window is created using the gtk_window_new() function, which takes a parameter specifying the type of window to create (in this case, GTK_WINDOW_TOPLEVEL, which is a top-level window with a title bar and border). The gtk_widget_show() function is used to display the window on the screen. The gtk_main() function is an infinite loop that waits for events, such as user interactions, to occur and dispatches them to the appropriate event handlers. The code will run this loop until the application is closed by the user.
+
+
