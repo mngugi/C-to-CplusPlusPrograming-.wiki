@@ -1701,3 +1701,32 @@ This means that the code block inside the do-while loop will execute an infinite
 
 The program also uses the "get" function to wait for the user to press enter before ending the program.
 It is an infinite loop and it will run until the user stops it by closing the console window or stopping the execution.
+
+---
+
+###Xoroperator.cpp
+**Code**
+```cpp
+#include <iostream>
+
+int xorOperation(int a, int b);
+
+int main()
+{
+    std::cout << xorOperation(1, 0) << std::endl;
+    std::cout << xorOperation(1, 1) << std::endl;
+    std::cout << xorOperation(0, 1) << std::endl;
+    std::cout << xorOperation(0, 0) << std::endl;
+
+    return 0;
+}
+
+int xorOperation(int a, int b)
+{
+    return (a || b) && !(a && b);
+}
+
+
+```
+The code implements the XOR logic function using C++ and the iostream library. It should compile and run successfully. The XOR function takes two integer arguments a and b and returns the result of the XOR operation.
+
