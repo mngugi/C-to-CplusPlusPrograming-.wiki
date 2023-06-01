@@ -1704,7 +1704,7 @@ It is an infinite loop and it will run until the user stops it by closing the co
 
 ---
 
-###Xoroperator.cpp
+### Xoroperator.cpp
 **Code**
 ```cpp
 #include <iostream>
