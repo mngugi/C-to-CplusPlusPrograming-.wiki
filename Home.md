@@ -1739,7 +1739,7 @@ The code implements the XOR logic function using C++ and the iostream library. I
 
 ```cpp
 
-The code you provided is a simple GTK+ application that creates a top-level window and displays it. The following is a breakdown of what each line of code does:
+The code is a simple GTK+ application that creates a top-level window and displays it. The following is a breakdown of what each line of code does:
 
 `#include <gtk/gtk.h>`: This line includes the GTK+ header file, which contains all of the declarations for the GTK+ functions and widgets.
 `int main (int argc, char *argv[])` : This line defines the main() function, which is the entry point for all GTK+ applications.
@@ -1748,7 +1748,8 @@ The code you provided is a simple GTK+ application that creates a top-level wind
 `gtk_widget_show (win);` : This line displays the win window.
 `gtk_main ();` : This line starts the GTK+ main loop, which will continue to run until the user closes the window.
 `return 0;` : This line returns 0 from the main() function, which indicates that the application exited successfully.
-When you run this code, it will create a new window with no title bar or border. You can resize and move the window, but you cannot close it. To close the window, you can click the window's close button or press the Ctrl+W keyboard shortcu
+When you run this code, it will create a new window with no title bar or border. 
+You can resize and move the window, but you cannot close it. To close the window, you can click the window's close button or press the Ctrl+W keyboard shortcut
 
 ```
 
