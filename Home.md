@@ -26,7 +26,7 @@ Check the GTK Include Path: Ensure that the GTK header files are present in the 
 This command will list the locations where the gtk.h header file is found. Note the directory path, and when compiling the code, add the -I flag followed by that path. For example:
 
 
-**`gcc -o program program.c -I/path/to/gtk/headers `pkg-config --cflags --libs gtk+-3.0``**
+`**gcc -o program program.c -I/path/to/gtk/headers `pkg-config --cflags --libs gtk+-3.0`**`
 
 Update Your System: Ensure that your system is up to date with the latest software packages and updates. This step can help in case there were any missing dependencies or compatibility issues.
 
