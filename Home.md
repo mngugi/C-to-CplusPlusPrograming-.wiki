@@ -2085,11 +2085,12 @@ The gtk_widget_show_all() function shows all the widgets in the window. Then, gt
 Finally, the program returns 0 to indicate successful execution.
 
 
+---
 
 
 
 
-Regenerate response
+
 
 
 
